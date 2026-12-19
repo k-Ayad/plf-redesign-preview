@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Donate — Perfect Light Foundation (redesign preview)</title>
+<link rel="icon" href="https://plf-ghana.org/wp-content/uploads/2023/08/cropped-Final-Logo-ghana-ngo-1-2-150x150.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="preview">Design preview for the PLF founders — no real payment is taken on this page.</div>
+
+<header>
+<div class="wrap">
+<a class="brand" href="index.html"><img src="https://plf-ghana.org/wp-content/uploads/2023/08/cropped-Final-Logo-ghana-ngo-1-2-150x150.png" alt="Perfect Light Foundation logo"><span>Perfect Light<br>Foundation</span></a>
+<span style="display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#007138" stroke-width="2.2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Secure donation · receipt by email</span>
+</div>
+</header>
+
+<main class="wrap">
+<div class="dgrid">
+<div>
+<p class="eyebrow">Donate</p>
+<h1>Your gift keeps a rural clinic and classroom open.</h1>
+<p class="lead">Many families in rural Ghana live hours from a hospital. Your donation pays for free medicine for schoolchildren, daily school meals, clean water and skills training.</p>
+<img class="dphoto" src="https://plf-ghana.org/wp-content/uploads/2025/09/Still-2025-09-17-150747_1.2.1-1024x576.jpg" alt="A schoolgirl having her eyes checked at a PLF school clinic">
+<ul class="checks">
+<li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#007138" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></svg><span><b>Real reports.</b> Our annual report and accounts are public.</span></li>
+<li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#007138" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></svg><span><b>Registered in Ghana.</b> Reg. no. [YOUR REG. NO.]</span></li>
+<li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#007138" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></svg><span><b>Trusted by partners</b> including Light for All Canada and Verein Lotus Zurich.</span></li>
+</ul>
+</div>
+
+<form class="form" id="giveForm" aria-label="Donation form" onsubmit="return false">
+<div class="seg" role="group" aria-label="How often"><button type="button" data-freq="m">Monthly</button><button type="button" data-freq="o">One-time</button></div>
+<div class="fhead"><b>Choose an amount</b>
+<div class="cur" role="group" aria-label="Currency"><button type="button" data-cur="USD">USD</button><button type="button" data-cur="EUR">EUR</button><button type="button" data-cur="CAD">CAD</button><button type="button" data-cur="GHS">GHS</button></div></div>
+<div class="amts">
+<button type="button" class="opt" data-amt="0"><span class="v"></span><span class="s"></span></button>
+<button type="button" class="opt" data-amt="1"><span class="v"></span><span class="s"></span></button>
+<button type="button" class="opt" data-amt="2"><span class="v"></span><span class="s"></span></button>
+<button type="button" class="opt" data-amt="3"><span class="v"></span><span class="s"></span></button>
+</div>
+<div class="other"><label for="other">Other amount</label><input id="other" type="text" inputmode="decimal"></div>
+<div class="summary" id="summary"></div>
+<div><b style="font-family:Poppins,sans-serif;font-size:18px;display:block;margin-bottom:10px">Pay with</b>
+<div class="methods">
+<button type="button" class="opt" data-method="0"><span class="n">Card / Apple Pay</span><span class="s">Visa, Mastercard · Stripe</span></button>
+<button type="button" class="opt" data-method="1"><span class="n">PayPal</span><span class="s">Fast for donors abroad</span></button>
+<button type="button" class="opt" data-method="2"><span class="n">Mobile Money</span><span class="s">MTN, Telecel, AirtelTigo</span></button>
+<button type="button" class="opt" data-method="3"><span class="n">Bank transfer</span><span class="s">For large gifts</span></button>
+</div></div>
+<div class="note" id="bank">Bank details will appear here in a click-to-copy box (kept from the current Donate page).</div>
+<label class="honour"><input type="checkbox">Give in honour or memory of someone</label>
+<button type="submit" class="big-btn" id="go">Donate</button>
+<div class="note" id="demo">This is a design preview, so no payment was taken. On the live site this button opens the secure GiveWP checkout.</div>
+<p class="fine">Payments by Stripe, PayPal and Paystack. We never see your card details.</p>
+</form>
+</div>
+
+<section style="padding:0 0 64px">
+<h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:22px">Other ways to give</h2>
+<div class="ways" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="way"><h3>Bank transfer</h3><p>For large gifts and organisations, with the account details in a click-to-copy box.</p></div>
+<div class="way"><h3>Mobile Money in Ghana</h3><p>MTN MoMo, Telecel Cash and AirtelTigo Money through the Paystack checkout.</p></div>
+<div class="way"><h3>Sponsor a project</h3><p>Companies and churches: fund a borehole, a convoy or the ICT lab.</p><a href="mailto:info@plf-ghana.org">Request the pack →</a></div>
+</div>
+</section>
+
+<section id="faq" style="padding:0 0 88px">
+<h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:22px">Questions donors ask</h2>
+<div class="faq">
+<details open><summary>Where does my money go?</summary><p>To the programme you choose, or where the need is greatest. [X]% goes directly to programmes — see our annual report.</p></details>
+<details><summary>Will I get a receipt?</summary><p>Yes, by email straight after your gift, plus a yearly summary for monthly donors.</p></details>
+<details><summary>Can I change or cancel a monthly gift?</summary><p>Anytime, from the link in your receipt email or by writing to info@plf-ghana.org.</p></details>
+<details><summary>Is my donation tax-deductible?</summary><p>[Confirm per country.]</p></details>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="legal" style="border:0;margin:0;padding:0"><span>© 2026 Perfect Light Foundation · info@plf-ghana.org · +233 20 533 8317</span><a href="index.html" style="display:inline;margin:0">← Back to home</a></div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
